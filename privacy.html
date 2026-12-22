@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How WristCue stores tasks on your iPhone, syncs with Apple Watch and lets you manage or delete your data.">
+  <title>Privacy policy | WristCue</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fbfdfc;
+      --ink: #102e2c;
+      --text: #2c4543;
+      --muted: #4d6764;
+      --teal: #00695e;
+      --wash: #e6f5f0;
+      --line: #cadeda;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0d1919;
+        --ink: #f0fbfa;
+        --text: #d5e6e3;
+        --muted: #adc5c1;
+        --teal: #71e2cc;
+        --wash: #15312e;
+        --line: #34504e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 5vw, 2rem);
+      background: var(--paper);
+      color: var(--text);
+      font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    header, footer, nav, .brand {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header, footer { justify-content: space-between; gap: .5rem; }
+    header { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+    .brand { gap: .4rem; color: var(--ink); font-size: 1.25rem; font-weight: 750; letter-spacing: -.04em; }
+    .brand svg { color: var(--teal); }
+    header nav { gap: .15rem; font-size: .9375rem; }
+    header nav > * { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .75rem; }
+    [aria-current] { border-radius: 2rem; background: var(--wash); color: var(--ink); font-weight: 700; }
+    a { color: var(--teal); font-weight: 650; text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+    h1, h2, strong { color: var(--ink); }
+    h1 { margin: clamp(2rem, 6vw, 3.5rem) 0 .8rem; font-size: clamp(2.25rem, 7vw, 3.5rem); line-height: 1.12; letter-spacing: -.04em; }
+    h2 { margin: 0; font-size: clamp(1.35rem, 3.5vw, 1.65rem); line-height: 1.3; letter-spacing: -.02em; }
+    p { margin: .8rem 0 0; }
+    .meta, footer { color: var(--muted); font-size: .9375rem; }
+    .lead { color: var(--ink); font-size: 1.2rem; line-height: 1.55; margin-top: 1.25rem; }
+    main nav, footer nav { gap: 0 1.4rem; }
+    main nav { margin-top: .9rem; }
+    main nav a, footer a, .email { display: inline-block; max-width: 100%; padding: .65rem 0; }
+    section { margin-top: 1.8rem; padding-top: 1.8rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+    .panel { padding: clamp(1.15rem, 4vw, 1.8rem); background: var(--wash); border: 0; border-radius: 1.2rem; }
+    .panel + section { border-top: 0; padding-top: .25rem; }
+    .email { font-size: 1.2rem; }
+    footer { margin-top: 2rem; padding: 1rem 0 2rem; border-top: 1px solid var(--line); }
+    @media (max-width: 22rem) {
+      .brand { font-size: 1.125rem; }
+      header nav > * { padding: 0 .55rem; }
+    }
+    @media print {
+      :root { color-scheme: light; --paper: white; --ink: black; --text: black; --muted: black; --teal: black; --wash: white; }
+      nav { display: none; }
+      h1, h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <span class="brand">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 15a12 12 0 1 1-7-10"/><path d="m10 15 5 5L27 7"/>
+      </svg>
+      WristCue
+    </span>
+    <nav aria-label="WristCue pages">
+      <a href="support.html">Support</a>
+      <span aria-current="page">Privacy</span>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="meta">Last updated: <time datetime="2026-12-21">December 21, 2026</time></p>
+    <p class="lead">Your iPhone stores your tasks and progress. WristCue syncs selected details with your paired Apple Watch, but the app doesn't send your task content to us.</p>
+    <p>Alon Friedman operates WristCue. You don't need an account. The app has no server or cloud integration and uses no advertising, analytics or tracking tools. We don't sell your data.</p>
+    <nav aria-label="On this page">
+      <a href="#choices">Manage or delete data</a>
+      <a href="#contact">Privacy requests</a>
+    </nav>
+
+    <section>
+      <h2>What your iPhone stores</h2>
+      <p>WristCue saves the original names, notes and descriptions you enter for routines and one-time tasks. It uses times, repeat patterns, each routine's time zone, priorities and reminder settings to plan your day and schedule reminders.</p>
+      <p>WristCue records completions and actions you undo to show your progress. It saves your Not Now settings and remembers which suggestions you postponed so it knows when to suggest them again. Deletion markers and sync receipts prevent old actions from being applied again.</p>
+    </section>
+
+    <section>
+      <h2>What reaches your Apple Watch</h2>
+      <p>Apple manages transfers between paired devices through WatchConnectivity. Your watch receives task titles, times, time zones, priorities, suggestion order, relevant settings and recent records of completions, undos and deferrals. It doesn't receive your notes, descriptions, reports or full history.</p>
+      <p>When you complete a task, undo a completion or postpone a suggestion on your watch, the change syncs back to your iPhone. Offline actions stay on the device until the apps can sync. Apple controls when transfers take place.</p>
+      <p><strong>Inside the watch app, task titles are visible.</strong> On the watch face, titles are hidden by default. The watch app shares a limited, protected snapshot only with its own WidgetKit extension on that watch. This extension displays the watch face complication.</p>
+      <p>watchOS controls privacy, caching and refresh timing. A title that was visible before you changed a setting may remain on the face briefly.</p>
+    </section>
+
+    <section class="panel" id="choices" tabindex="-1">
+      <h2>Manage or delete your data</h2>
+      <p><strong>Reminders.</strong> WristCue can schedule optional notifications locally on your iPhone. They use generic wording. To turn them on or off, go to Settings &rarr; Notifications &rarr; WristCue.</p>
+      <p><strong>Watch face titles.</strong> In WristCue on iPhone, go to Today &rarr; Settings &rarr; Watch face privacy. Turn &ldquo;Show task titles on the watch face&rdquo; on or off. This doesn't hide titles inside the watch app.</p>
+      <p><strong>Routines and history.</strong> Tasks and history stay on your iPhone until you remove them. Deleting a routine stops future scheduling but doesn't erase its history. You can delete a history entry separately. A minimal deletion marker and sync receipts can remain to prevent an old action from being applied again.</p>
+      <p><strong>Start Fresh.</strong> To clear tasks, history and Smart Rotation state from your iPhone, choose Today &rarr; Settings &rarr; Start Fresh and confirm. Global preferences and watch pairing stay in place. The watch updates when it next syncs. This doesn't erase device backups or support emails.</p>
+      <p><strong>Reset Watch sync</strong> is a different action. It leaves your iPhone data intact and flags unresolved watch actions for review.</p>
+    </section>
+
+    <section>
+      <h2>Backups and diagnostics</h2>
+      <p>Depending on your settings, device backups may include WristCue data. Apple handles backups and system diagnostics separately from WristCue, under Apple's policies. You can review those choices in your device settings.</p>
+    </section>
+
+    <section id="contact" tabindex="-1">
+      <h2>Support email and privacy requests</h2>
+      <p>Email is optional. If you write to us, we receive your email address, message and any attachments you choose to send. We use them to respond and investigate the issue you describe. Please leave out private task details.</p>
+      <p>Our email providers process and store correspondence to deliver and manage it. Providers handling information on our behalf must protect it at least as described in this policy. We keep correspondence only as long as needed to handle your request, follow up or meet legal obligations.</p>
+      <p>To ask about privacy, withdraw consent or request access, correction or deletion of support correspondence, email us. We can't view or erase the tasks on your devices for you.</p>
+      <a class="email" href="mailto:alon@friedman.me">alon@friedman.me</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Alon Friedman</span>
+    <nav aria-label="More links">
+      <a href="support.html">WristCue support</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+</body>
+</html>

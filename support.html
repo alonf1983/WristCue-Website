@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Get help with WristCue on iPhone and Apple Watch, troubleshoot sync and reminders, or contact Alon Friedman.">
+  <title>Support | WristCue</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fbfdfc;
+      --ink: #102e2c;
+      --text: #2c4543;
+      --muted: #4d6764;
+      --teal: #00695e;
+      --wash: #e6f5f0;
+      --line: #cadeda;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0d1919;
+        --ink: #f0fbfa;
+        --text: #d5e6e3;
+        --muted: #adc5c1;
+        --teal: #71e2cc;
+        --wash: #15312e;
+        --line: #34504e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 5vw, 2rem);
+      background: var(--paper);
+      color: var(--text);
+      font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    header, footer, nav, .brand {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header, footer { justify-content: space-between; gap: .5rem; }
+    header { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+    .brand { gap: .4rem; color: var(--ink); font-size: 1.25rem; font-weight: 750; letter-spacing: -.04em; }
+    .brand svg { color: var(--teal); }
+    header nav { gap: .15rem; font-size: .9375rem; }
+    header nav > * { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .75rem; }
+    [aria-current] { border-radius: 2rem; background: var(--wash); color: var(--ink); font-weight: 700; }
+    a { color: var(--teal); font-weight: 650; text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+    h1, h2, strong { color: var(--ink); }
+    h1 { margin: clamp(2rem, 6vw, 3.5rem) 0 .8rem; font-size: clamp(2.25rem, 7vw, 3.5rem); line-height: 1.12; letter-spacing: -.04em; }
+    h2 { margin: 0; font-size: clamp(1.35rem, 3.5vw, 1.65rem); line-height: 1.3; letter-spacing: -.02em; }
+    p { margin: .8rem 0 0; }
+    .meta, footer { color: var(--muted); font-size: .9375rem; }
+    .lead { color: var(--ink); font-size: 1.2rem; line-height: 1.55; margin-top: 1.25rem; }
+    footer nav { gap: 0 1.4rem; }
+    footer a, .email { display: inline-block; max-width: 100%; padding: .65rem 0; }
+    section { margin-top: 1.8rem; padding-top: 1.8rem; border-top: 1px solid var(--line); }
+    .panel { padding: clamp(1.15rem, 4vw, 1.8rem); background: var(--wash); border: 0; border-radius: 1.2rem; }
+    .panel + section { border-top: 0; padding-top: .25rem; }
+    .email { font-size: 1.2rem; }
+    .email + p { margin-top: 0; }
+    ol { margin: 1rem 0 0; padding-left: 1.5rem; }
+    li { padding-left: .3rem; }
+    li + li { margin-top: .6rem; }
+    li::marker { color: var(--teal); font-weight: 700; }
+    h2 + details { margin-top: .55rem; }
+    details + details { border-top: 1px solid var(--line); }
+    details[open] { padding-bottom: 1.35rem; }
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 1.1rem .35rem 1.1rem 0;
+      color: var(--ink);
+      font-weight: 650;
+      line-height: 1.45;
+      cursor: pointer;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "";
+      flex: 0 0 .55rem;
+      height: .55rem;
+      border: solid var(--teal);
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+    summary:hover, details[open] summary { color: var(--teal); }
+    details[open] summary::after { transform: rotate(-135deg); }
+    summary + p, summary + ol { margin-top: 0; }
+    footer { margin-top: 2rem; padding: 1rem 0 2rem; border-top: 1px solid var(--line); }
+    @media (max-width: 22rem) {
+      .brand { font-size: 1.125rem; }
+      header nav > * { padding: 0 .55rem; }
+    }
+    @media print {
+      :root { color-scheme: light; --paper: white; --ink: black; --text: black; --muted: black; --teal: black; --wash: white; }
+      nav, summary::after { display: none; }
+      h1, h2, summary { break-after: avoid; }
+      details::details-content { content-visibility: visible; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <span class="brand">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M28 15a12 12 0 1 1-7-10"/><path d="m10 15 5 5L27 7"/>
+      </svg>
+      WristCue
+    </span>
+    <nav aria-label="WristCue pages">
+      <span aria-current="page">Support</span>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Support</h1>
+    <p class="meta">Last updated: <time datetime="2026-12-21">December 21, 2026</time></p>
+    <p class="lead">WristCue runs on iPhone with iOS 27 or later. To use the companion app, pair an Apple Watch running watchOS 27 or later. No sign-in is needed.</p>
+
+    <section class="panel">
+      <h2>Contact support</h2>
+      <p>For help, feedback or feature requests, email Alon Friedman.</p>
+      <a class="email" href="mailto:alon@friedman.me">alon@friedman.me</a>
+      <p>If something went wrong, describe what you expected and what happened. Include your WristCue and iOS versions, plus watchOS if relevant. Leave out task names and notes, and hide private details in screenshots.</p>
+    </section>
+
+    <section>
+      <h2>Get started</h2>
+      <ol>
+        <li>Open WristCue on iPhone and add a routine or a one-time task. Use <strong>Routines</strong> to manage your routines.</li>
+        <li>Check <strong>Today</strong> for suggestions and <strong>Progress</strong> for your completion history.</li>
+        <li>For the first watch sync, make sure WristCue is installed and up to date on both devices. Keep them close and open WristCue on both.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Common questions</h2>
+      <details>
+        <summary>Why hasn't my watch updated?</summary>
+        <ol>
+          <li>Check that the watch is still paired with your iPhone and the devices are near each other.</li>
+          <li>Update WristCue on both devices, then open both apps.</li>
+          <li>Choose <strong>Retry sync</strong> in WristCue. Apple manages the transfer, so changes may not appear immediately. Offline actions stay pending until the devices can sync.</li>
+        </ol>
+        <p>If changes are still missing, email support. Don't use <strong>Start Fresh</strong> to fix sync: it clears your tasks and history. <strong>Reset Watch sync</strong> leaves your iPhone data intact and flags unresolved watch actions for review.</p>
+      </details>
+      <details>
+        <summary>How do I add WristCue to my watch face?</summary>
+        <p>Touch and hold the watch face, tap <strong>Edit</strong> and go to <strong>Complications</strong>. Choose a supported circular or rectangular slot, then select WristCue. If you don't see it, check that the watch app is installed and try a different slot or face.</p>
+        <p>Tapping the complication opens WristCue. It doesn't mark a task complete.</p>
+      </details>
+      <details>
+        <summary>Why do I see a Ready dot instead of a title?</summary>
+        <p>The Ready dot means details are hidden. Task titles are visible inside the watch app but hidden on the watch face by default.</p>
+        <p>On iPhone, go to <strong>Today &rarr; Settings &rarr; Watch face privacy</strong> and turn on <strong>Show task titles on the watch face</strong>. Turn it off there to hide them again.</p>
+        <p>Use <strong>Retry sync</strong> to request a refresh. watchOS controls privacy and update timing, so a previous title can remain visible briefly.</p>
+      </details>
+      <details>
+        <summary>Why doesn't Smart Rotation reorder my list?</summary>
+        <p>Smart Rotation changes the suggested task, not the order of your list. Tasks in an active time window take priority. Among flexible <strong>Anytime</strong> tasks, WristCue rotates which one it suggests.</p>
+        <p>Adjust this in <strong>Today &rarr; Settings &rarr; Smart Rotation</strong> on iPhone.</p>
+      </details>
+      <details>
+        <summary>What does Not Now do?</summary>
+        <p>On Apple Watch, <strong>Not Now</strong> postpones the current suggestion for 60 minutes by default, or until midnight if that comes first. It doesn't mark the task complete or change a reminder.</p>
+        <p>To change the delay, go to <strong>Today &rarr; Settings &rarr; Smart Rotation</strong> on iPhone.</p>
+      </details>
+      <details>
+        <summary>Why didn't I get a reminder?</summary>
+        <p>Check that the task has a reminder and that its time is correct. On iPhone, go to <strong>Settings &rarr; Notifications &rarr; WristCue</strong> and allow notifications. If reminders arrive quietly or late, check your Focus and notification summary settings.</p>
+        <p>Reminders are optional, local to the iPhone and use generic wording.</p>
+      </details>
+      <details>
+        <summary>How do I undo a completion?</summary>
+        <p>If you marked a task complete by mistake, choose <strong>Undo</strong>. Review the history in <strong>Progress</strong> on iPhone. If you made the change on your watch while offline, allow time for the devices to sync.</p>
+      </details>
+      <details>
+        <summary>Can I delete a routine without losing its history?</summary>
+        <p>Yes. Deleting a routine stops future scheduling. To remove a history entry, delete that entry separately. For details about individual records and what <strong>Start Fresh</strong> clears, see <a href="privacy.html#choices">Manage or delete your data</a>.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Alon Friedman</span>
+    <nav aria-label="More links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </footer>
+</body>
+</html>
