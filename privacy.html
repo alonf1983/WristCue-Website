@@ -95,11 +95,12 @@
 
   <main>
     <h1>Privacy policy</h1>
-    <p class="meta">Last updated: <time datetime="2026-12-21">December 21, 2026</time></p>
+    <p class="meta">Last updated: <time datetime="2026-12-22">December 22, 2026</time></p>
     <p class="lead">Your iPhone stores your tasks and progress. WristCue syncs selected details with your paired Apple Watch, but the app doesn't send your task content to us.</p>
-    <p>Alon Friedman operates WristCue. You don't need an account. The app has no server or cloud integration and uses no advertising, analytics or tracking tools. We don't sell your data.</p>
+    <p>Alon Friedman operates WristCue. You don't need a WristCue account. The app has no developer-operated server and uses no advertising, analytics or tracking tools. We don't sell your data. Optional private backups use your own iCloud account.</p>
     <nav aria-label="On this page">
       <a href="#choices">Manage or delete data</a>
+      <a href="#backups">Backups and recovery</a>
       <a href="#contact">Privacy requests</a>
     </nav>
 
@@ -122,12 +123,23 @@
       <p><strong>Reminders.</strong> WristCue can schedule optional notifications locally on your iPhone. They use generic wording. To turn them on or off, go to Settings &rarr; Notifications &rarr; WristCue.</p>
       <p><strong>Watch face titles.</strong> In WristCue on iPhone, go to Today &rarr; Settings &rarr; Watch face privacy. Turn &ldquo;Show task titles on the watch face&rdquo; on or off. This doesn't hide titles inside the watch app.</p>
       <p><strong>Routines and history.</strong> Tasks and history stay on your iPhone until you remove them. Deleting a routine stops future scheduling but doesn't erase its history. You can delete a history entry separately. A minimal deletion marker and sync receipts can remain to prevent an old action from being applied again.</p>
-      <p><strong>Start Fresh.</strong> To clear tasks, history and Smart Rotation state from your iPhone, choose Today &rarr; Settings &rarr; Start Fresh and confirm. Global preferences and watch pairing stay in place. The watch updates when it next syncs. This doesn't erase device backups or support emails.</p>
+      <p><strong>Start Fresh.</strong> To clear tasks, history and Smart Rotation state from your iPhone, choose Today &rarr; Settings &rarr; Start Fresh and confirm. Global planning preferences and watch pairing stay in place. The watch updates when it next syncs. This pauses backups and doesn't erase iCloud copies, exported files, device backups or support emails.</p>
       <p><strong>Reset Watch sync</strong> is a different action. It leaves your iPhone data intact and flags unresolved watch actions for review.</p>
     </section>
 
+    <section id="backups" tabindex="-1">
+      <h2>Optional backups and recovery</h2>
+      <p><strong>iCloud Backup is off by default.</strong> Where available, you can enable it in Today &rarr; Settings &rarr; Backup &amp; Restore. This saves separate recovery points in your private iCloud database, not a live mirror of your tasks. Apple provides this storage and it counts against your quota. We don't receive copies. You can check for backups without turning on uploads.</p>
+      <p>A copy includes task names, descriptions and notes, schedules, time zones, preferences, reminders, completion and undo history, earlier schedules, deletion markers and current suggestion state. The accompanying details include the date, size, version and counts. Device pairing, cloud permissions and unsent Watch actions are not restored.</p>
+      <p>Automatic Backup is a separate choice. After changes, it runs at most once per UTC day when the app has an opportunity. WristCue keeps the newest verified automatic copy for each of the last seven backed-up days and four backed-up ISO weeks in the same backup series, counting overlapping copies only once. Manual copies stay until you delete them. Older copies may remain while cleanup is pending.</p>
+      <p>On this iPhone, WristCue keeps a local account comparison value, your backup choices, status and protected temporary files for retries and recovery. If it cannot confirm the account or the backup settings from an earlier installation, it can ask you to enable uploads again. A verified copy is not a live view of later changes.</p>
+      <p>Turn backup off to stop new uploads and automatic cleanup. Changing a task, resetting the app or restoring a version doesn't delete an earlier cloud copy. Use <strong>Manage Backups</strong> to delete selected iCloud copies without deleting local tasks. After a reset, restore or account change, you must choose to enable uploads again.</p>
+      <p><strong>Files.</strong> Exports are encrypted with your passphrase. Store it separately. We cannot retrieve it. Anyone with the file and passphrase can read the contents. Your chosen location or file provider controls storage of the exported copy. Delete it there separately.</p>
+      <p>Restore replaces, rather than merges, local data after you confirm. Sync the Watch first if possible. Your iPhone keeps a protected local recovery copy while it verifies the result. After an interruption, you can decide later, review and restore previous data, or verify and keep your current data. Keeping current data deletes the previous local copy after verification. Restoring previous data can discard newer edits. Watch face titles and automatic backups are off after replacement.</p>
+    </section>
+
     <section>
-      <h2>Backups and diagnostics</h2>
+      <h2>Apple device backups and diagnostics</h2>
       <p>Depending on your settings, device backups may include WristCue data. Apple handles backups and system diagnostics separately from WristCue, under Apple's policies. You can review those choices in your device settings.</p>
     </section>
 

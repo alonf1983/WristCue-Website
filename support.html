@@ -127,7 +127,7 @@
 
   <main>
     <h1>Support</h1>
-    <p class="meta">Last updated: <time datetime="2026-12-21">December 21, 2026</time></p>
+    <p class="meta">Last updated: <time datetime="2026-12-22">December 22, 2026</time></p>
     <p class="lead">WristCue runs on iPhone with iOS 27 or later. To use the companion app, pair an Apple Watch running watchOS 27 or later. No sign-in is needed.</p>
 
     <section class="panel">
@@ -176,7 +176,25 @@
       <details>
         <summary>What does Not Now do?</summary>
         <p>On Apple Watch, <strong>Not Now</strong> postpones the current suggestion for 60 minutes by default, or until midnight if that comes first. It doesn't mark the task complete or change a reminder.</p>
+        <p>The confirmation names the suggestion you postponed. The next card is ready to use. If every flexible suggestion is postponed, you can still complete any available row. Deferrals keep their original end times when the Watch reconnects.</p>
         <p>To change the delay, go to <strong>Today &rarr; Settings &rarr; Smart Rotation</strong> on iPhone.</p>
+      </details>
+      <details>
+        <summary>How can I back up or recover my routines?</summary>
+        <p>Go to <strong>Today &rarr; Settings &rarr; Backup &amp; Restore</strong> on iPhone. Where available, iCloud Backup uses your private iCloud storage, not Apple's whole-device backup. It is off by default. Enable it and choose <strong>Back Up Now</strong>, or separately turn on <strong>Automatic Backup</strong>. Check the last verified date, not just the upload attempt.</p>
+        <p>Automatic backup runs after changes at most once per UTC day when the app can run. For each backup series it keeps the newest verified automatic copy for each of the last seven backed-up UTC days and four backed-up ISO weeks, without duplicates. Manual copies remain until deleted. Turning backup off keeps existing copies. Delete selected copies in <strong>Manage Backups</strong>.</p>
+        <p>Read the status below <strong>Automatic Backup</strong>. Pending changes are not yet protected. If a retry time is shown, wait until then and reopen WristCue. If backup is paused, fix the reported problem, such as insufficient iCloud space, then choose <strong>Resume automatic backup</strong>. A cleanup warning does not undo a verified backup. Use <strong>Retry cleanup</strong> without uploading another copy.</p>
+        <p>On a new phone, use the same iCloud account and choose <strong>Check for iCloud backups</strong>. If unavailable, check your connection, account, permissions and quota. An error does not mean that your backups are gone. Files export and import work without iCloud Backup.</p>
+      </details>
+      <details>
+        <summary>What happens when I restore an older version?</summary>
+        <p>First sync your Watch if possible. Preview the date and counts, then confirm only if you want to replace local routines, settings and history. There is no merge. Unsynced Watch actions can't be in the backup and go to review. After a restore, open both apps to sync and check reminder permissions. Face titles and automatic backups stay off until you choose to enable them.</p>
+        <p>If a restore was interrupted, use <strong>Decide later</strong> to preserve the local copy, or <strong>Review previous data</strong> to preview it. Restoring it can discard newer edits. To keep the current version, choose <strong>Verify and keep current data</strong>. This permanently deletes the previous local copy only after confirmation and verification.</p>
+        <p>If verification fails, unlock your iPhone, check available storage and retry. You can export current work to Files separately. Don't erase or reinstall to resolve an error. Contact support without sending private task details, backup files or passphrases.</p>
+      </details>
+      <details>
+        <summary>How do I transfer a backup using Files?</summary>
+        <p>Choose <strong>Export Backup</strong> and use a strong passphrase. Keep the encrypted file and passphrase separately. On the other iPhone, choose <strong>Import Backup</strong>, select the file and enter the same passphrase. We cannot recover a lost passphrase. The file includes sensitive notes and history. See <a href="privacy.html#backups">backups and recovery</a>.</p>
       </details>
       <details>
         <summary>Why didn't I get a reminder?</summary>
